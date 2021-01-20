@@ -7,16 +7,16 @@ Each user-defined function definition has two parts:
 
 1. [QueryInformation](#queryinformation):
 The first part describes the name and how the function should be displayed in Excel in the function dialog.
-   <img src="Images/SsqUdf.json.md - QueryInformation.png" style="zoom:50%;" />
+   <img src="Images/SsqUdf.json.md - QueryInformation.png" width="100%" height="100%" />
    How it looks like in the Excel function dialog:
-   <img src="Images/SsqUdf.json.md - Excel function dialog (QGF).png" style="zoom: 33%;" />
+   <img src="Images/SsqUdf.json.md - Excel function dialog (QGF).png" width="50%" height="50%" />
    `Help on this function` is linked to the website which is defined under `Help Topic.`
    The `Help Link` object is currently not used.
    The `Comment` object value is an internal comment and used in the JSON file only.
    
 2. [QueryParameter](#queryparameter):
    The second part defines the website and how the stock value should be query from it.
-   <img src="Images/SsqUdf.json.md - QueryParameter.png" style="zoom: 50%;" />
+   <img src="Images/SsqUdf.json.md - QueryParameter.png" width="50%" height="50%" />
 
 At the beginning of the [SsqUdf.json](https://raw.githubusercontent.com/LelandGrunt/FFE/master/FFE-AddIn/SSQ/SsqUdf.json) file there is an additional meta data section which describes all possible objects in `QueryInformation` and ` QueryParameter`.
 
