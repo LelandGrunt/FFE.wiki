@@ -370,12 +370,17 @@ The examples shown above can be downloaded <a href="Attachments/AVQ Examples.xls
 ## Options
 
 All AVQ specific options are available via the ribbon group AVQ in the ribbon tab FFE.
-<img src="Images/AVQ.md - Options.png" width="20%" height="20%" />
+<img src="Images/AVQ.md - Options.png" width="25%" height="25%" />
 
 * `Set API Key`
   Sets the Alpha Vantage API Key.
+  
+* `Stop Refresh On Error`
+  If enabled, then (re-)calculation stops at the first `#AV_CALL_LIMIT_REACHED` error.
+  
 * `Refresh #AV-Errors`
   (Re-)Calculates all AVQ user-defined functions which previously returned an FFE formula #AV_-error.
+  
 * `Help`
   * `Alpha Vantage: Homepage`
     Link to the [Alpha Vantage Homepage](https://www.alphavantage.co).
