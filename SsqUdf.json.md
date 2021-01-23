@@ -98,10 +98,10 @@ The XPath and the CSS selector expression can normaly be copied by each modern w
 
 Other possibilities are to use browser extensions/add-ons (recommended), e.g.
 
-* Ruto - XPath Finder for [Chrome](https://chrome.google.com/webstore/detail/ruto-xpath-finder/ilcoelkkcokgeeijnopjnolmmighnppp) and [Firefox](https://addons.mozilla.org/de/firefox/addon/rutoxpath)
-* XPath Helper for [Chrome](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
-* ChroPath for [Chrome](https://chrome.google.com/webstore/detail/chropath/ljngjbnaijcbncmcnjfhigebomdlkcjo) and [Firefox](https://addons.mozilla.org/de/firefox/addon/chropath-for-firefox)
-* [xPath Finder](https://addons.mozilla.org/de/firefox/addon/xpath_finder/) for Firefox
+* `Ruto - XPath Finder` for [Chrome](https://chrome.google.com/webstore/detail/ruto-xpath-finder/ilcoelkkcokgeeijnopjnolmmighnppp) and [Firefox](https://addons.mozilla.org/de/firefox/addon/rutoxpath)
+* `XPath Helper` for [Chrome](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl)
+* `CSS Selector Helper` for [Chrome](https://chrome.google.com/webstore/detail/css-selector-helper-for-c/gddgceinofapfodcekopkjjelkbjodin)
+* `xPath Finder` for [Firefox](https://addons.mozilla.org/de/firefox/addon/xpath_finder/)
 
 For one query method different expressions for the same query result can be exists. Choose the one which performs the **best** and which consider **variants**. For example, XPath expressions which contains a fix currency are not working with stocks in other currencies. Or a CSS class for rising stock prices may not consider the falling stock prices.
 
