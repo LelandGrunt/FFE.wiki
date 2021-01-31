@@ -2,7 +2,7 @@
 
 The **CBQ** (Consorsbank Queries) function group returns the stock prices from the [Consorsbank](https://www.consorsbank.de) website.
 
-Example:
+Examples:
 
 * **=QCB("US5949181045")**
 * **=QCBF("US5949181045")**
